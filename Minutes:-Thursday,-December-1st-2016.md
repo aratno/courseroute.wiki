@@ -16,3 +16,6 @@ https://timetable.iit.artsci.utoronto.ca/api/courses?org=&code=CSC&section=&stud
 - Handholding vs. direct
 - As a student, can I favorite a course?
 - Favoriting a professor, etc.
+
+# Summary
+Today we found an API endpoint that supplies the raw JSON course information. It has everything from course codes, to offering dates, to meeting times and rooms. This is great - we don't have to worry about parsing things out now. But there is more work to be done, mostly regarding graph modeling and appropriating the data we have.
