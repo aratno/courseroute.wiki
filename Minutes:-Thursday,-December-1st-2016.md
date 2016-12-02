@@ -11,3 +11,8 @@ https://timetable.iit.artsci.utoronto.ca/api/courses?org=&code=CSC&section=&stud
     - Process wildcards, English descriptions
 - Write a naïve algorithm for course dependencies of a given course code
     - Viable path checking, etc.
+
+# Interfaces
+- Handholding vs. direct
+- As a student, can I favorite a course?
+- Favoriting a professor, etc.
