@@ -1,0 +1,1 @@
+- [Magellan](https://www.ece.utoronto.ca/undergraduates/programs/magellan/), used for ECE course selection / requirements
